@@ -7,7 +7,6 @@ module.exports = [
   {
     languageOptions: {
       ecmaVersion: 'latest',
-      sourceType: 'module',
       globals: globals.browser,
     },
     rules: {

@@ -2,6 +2,19 @@
 
 Все заметные изменения в этом репозитории фиксируются в этом файле.
 
+## [0.2.3] - 2026-12-27
+
+### Изменено
+
+- В обоих пресетах ESLint убран общий `sourceType: 'module'`. ESLint теперь распознаёт `.cjs` как CommonJS и принимает `require` и `module.exports` в скопированных конфигах.
+- Обновлены `eslint-config-prettier` до `10.1.9`, `globals` до `17.14.0`, `prettier` до `3.10.1`, `stylelint-config-recess-order` до `7.10.2` и `stylelint-order` до `8.1.3`. Версии в lockfile и командах установки синхронизированы.
+- В `AGENTS.md` закреплено правило описывать выполненные изменения в сообщениях коммитов в прошедшем времени.
+
+### Совместимость
+
+- Для Node.js 20.19 сохранены Stylelint 17, стандартный конфиг 40 и stylelint-order 8. Стандартный конфиг 41 требует Stylelint 18. [Миграция Stylelint 18](https://stylelint.io/migration-guide/to-18/), [изменения stylelint-order 9](https://github.com/hudochenkov/stylelint-order/releases/tag/9.0.0).
+- Оба ESLint-пресета используют ветку 9.39.5 с учётом peer-зависимости `eslint-plugin-react@7.37.5`.
+
 ## [0.2.2] - 2026-10-26
 
 ### Изменено

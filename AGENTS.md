@@ -28,8 +28,8 @@ There is no full unit/integration test suite yet. Validate changes through:
 When adding tests in the future, place them under `tests/` and name files `*.test.js`.
 
 ## Commit & Pull Request Guidelines
-Current git history is minimal (`Initial commit`, `Add files`), so use clear imperative commits going forward.
-- Preferred format: `type(scope): short summary` (example: `chore(eslint): tighten import rules`).
+Current git history is minimal (`Initial commit`, `Add files`), so use clear past-tense descriptions of completed changes going forward.
+- Preferred format: `type(scope): short summary` (example: `chore(eslint): tightened import rules`).
 - Keep commits focused to one concern.
 - PRs should include: purpose, changed files, validation steps, and before/after examples when config behavior changes.
 - Link related issues and attach terminal output snippets when validating in a consumer project.

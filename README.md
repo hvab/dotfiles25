@@ -41,7 +41,7 @@
 Зависимости для проекта-потребителя:
 
 ```bash
-npm i -D eslint@^9.39.5 @eslint/js@^9.39.5 globals@^17.13.0 prettier@^3.9.10 eslint-plugin-prettier@^5.5.7 eslint-config-prettier@^10.1.8 stylelint@^17.16.0 stylelint-config-standard@^40.0.0 stylelint-config-recess-order@^7.9.0 stylelint-order@^8.1.2
+npm i -D eslint@^9.39.5 @eslint/js@^9.39.5 globals@^17.14.0 prettier@^3.10.1 eslint-plugin-prettier@^5.5.7 eslint-config-prettier@^10.1.9 stylelint@^17.16.0 stylelint-config-standard@^40.0.0 stylelint-config-recess-order@^7.10.2 stylelint-order@^8.1.3
 ```
 
 ### React-проект
@@ -58,7 +58,7 @@ npm i -D eslint@^9.39.5 @eslint/js@^9.39.5 globals@^17.13.0 prettier@^3.9.10 esl
 Зависимости для проекта-потребителя:
 
 ```bash
-npm i -D eslint@^9.39.5 @eslint/js@^9.39.5 globals@^17.13.0 prettier@^3.9.10 eslint-plugin-prettier@^5.5.7 eslint-config-prettier@^10.1.8 eslint-plugin-react@^7.37.5 stylelint@^17.16.0 stylelint-config-standard@^40.0.0 stylelint-config-recess-order@^7.9.0 stylelint-order@^8.1.2
+npm i -D eslint@^9.39.5 @eslint/js@^9.39.5 globals@^17.14.0 prettier@^3.10.1 eslint-plugin-prettier@^5.5.7 eslint-config-prettier@^10.1.9 eslint-plugin-react@^7.37.5 stylelint@^17.16.0 stylelint-config-standard@^40.0.0 stylelint-config-recess-order@^7.10.2 stylelint-order@^8.1.3
 ```
 
 React-пресет явно включает `.js`, `.mjs`, `.cjs` и `.jsx`; TypeScript/TSX требует отдельного парсера и настроек проекта.
@@ -69,11 +69,13 @@ React-пресет явно включает `.js`, `.mjs`, `.cjs` и `.jsx`; Ty
 - ESLint: `^9.39.5`
 - `@eslint/js`: `^9.39.5`
 - `eslint-plugin-react`: `^7.37.5`
-- Prettier: `^3.9.10`
+- Prettier: `^3.10.1`
 - Stylelint: `^17.16.0`
 - `stylelint-config-standard`: `^40.0.0`
-- `stylelint-config-recess-order`: `^7.9.0`
-- `stylelint-order`: `^8.1.2`
+- `stylelint-config-recess-order`: `^7.10.2`
+- `stylelint-order`: `^8.1.3`
+
+Для совместимости с Node.js 20.19 используем Stylelint 17, стандартный конфиг 40 и stylelint-order 8. Стандартный конфиг 41 требует Stylelint 18. [Требования Stylelint 18 к Node.js](https://stylelint.io/migration-guide/to-18/#removed-support-for-end-of-life-and-older-versions-of-nodejs), [изменения stylelint-order 9](https://github.com/hudochenkov/stylelint-order/releases/tag/9.0.0).
 
 ## Почему ESLint остаётся на 9
 

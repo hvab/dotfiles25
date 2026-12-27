@@ -9,7 +9,6 @@ module.exports = [
     files: ['**/*.{js,mjs,cjs,jsx}'],
     languageOptions: {
       ecmaVersion: 'latest',
-      sourceType: 'module',
       globals: globals.browser,
       parserOptions: {
         ecmaFeatures: {
